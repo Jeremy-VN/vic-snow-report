@@ -5219,7 +5219,7 @@
   "date": "2026-12-10",
   "issued": "25 Sep 2026, 6:47 AM",
   "actual24h": 0,
-  "mw7": null,
+  "mw7": 0,
   "swDaily": {
    "Fri 25 Sep": "0 cm",
    "Sat 26 Sep": "0 cm",
@@ -5237,6 +5237,14 @@
    "Thu 8 Oct": "0 cm",
    "Fri 9 Oct": "0 cm"
   },
-  "mwDaily": {}
+  "mwDaily": {
+   "Thu 9": 0,
+   "Fri 10": 0,
+   "Sat 11": 0,
+   "Sun 12": 0,
+   "Mon 13": 0,
+   "Tue 14": 0,
+   "Wed 15": 0
+  }
  }
 ]
