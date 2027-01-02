@@ -5950,5 +5950,37 @@
    "Wed 5": 0,
    "Thu 6": 0
   }
+ },
+ {
+  "date": "2027-01-02",
+  "issued": "25 Sep 2027, 6:47 AM",
+  "actual24h": 0,
+  "mw7": 0,
+  "swDaily": {
+   "Sat 25 Sep": "0 cm",
+   "Sun 26 Sep": "0 cm",
+   "Mon 27 Sep": "0 cm",
+   "Tue 28 Sep": "0 cm",
+   "Wed 29 Sep": "0 cm",
+   "Thu 30 Sep": "0 cm",
+   "Fri 1 Oct": "0 cm",
+   "Sat 2 Oct": "0 cm",
+   "Sun 3 Oct": "0 cm",
+   "Mon 4 Oct": "0 cm",
+   "Tue 5 Oct": "0 cm",
+   "Wed 6 Oct": "0 cm",
+   "Thu 7 Oct": "0 cm",
+   "Fri 8 Oct": "0 cm",
+   "Sat 9 Oct": "0 cm"
+  },
+  "mwDaily": {
+   "Sat 1": 0,
+   "Sun 2": 0,
+   "Mon 3": 0,
+   "Tue 4": 0,
+   "Wed 5": 0,
+   "Thu 6": 0,
+   "Fri 7": 0
+  }
  }
 ]
